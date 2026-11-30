@@ -93,7 +93,7 @@ Agent reports must be short: pass or fail, files changed, any deviation from the
 ### Phase 4: Integrate and review (Tier H)
 
 1. Run the full build, tests and lint, then start the app and exercise the main flow.
-2. `router-reviewer` (read-only) checks the **diff** from `base_sha` (pass it `git diff <base_sha>`), not the whole repo, against the acceptance criteria, the contracts, security and conventions.
+2. `router-reviewer` (read-only) checks the **diff** from `base_sha` (paste the output of `git diff <base_sha>` into its prompt, since it has no shell), not the whole repo, against the acceptance criteria, the contracts, security and conventions.
 3. Turn each finding into a new task in PLAN.md and route it through Phase 3 at the right tier.
 4. Repeat until the acceptance criteria pass.
 
