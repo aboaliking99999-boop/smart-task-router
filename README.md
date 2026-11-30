@@ -6,7 +6,7 @@
 
 Most work doesn't need the biggest Claude model on max effort. This skill makes Claude pick the cheapest model and effort that can do **each part** of a task. Every part is verified, and Claude moves to a stronger model only when a check fails.
 
-| Approach | How it works | Cost |
+| Approach | How it works | Relative cost (estimate) |
 |---|---|---|
 | Max everything | Biggest model, max effort, every task | $$$$$ |
 | Manual | You switch models by hand | $$ |
@@ -39,21 +39,21 @@ Progress is saved in `.router/PROGRESS.md`, so in a new session just say *"conti
 ### Claude Code (recommended: includes the agents with effort settings)
 
 ```
-/plugin marketplace add celiktech24-cell/smart-task-router
+/plugin marketplace add aboaliking99999-boop/smart-task-router
 /plugin install smart-task-router@smart-task-router
 ```
 
 ### Claude Code, manual install
 
 ```bash
-git clone https://github.com/celiktech24-cell/smart-task-router
+git clone https://github.com/aboaliking99999-boop/smart-task-router
 cp -r smart-task-router/skills/smart-task-router ~/.claude/skills/
 cp smart-task-router/agents/*.md ~/.claude/agents/
 ```
 
 ### Claude app (claude.ai, desktop, Cowork)
 
-Download `smart-task-router-skill.zip` from the [Releases](../../releases) page and upload it in the Skills section of Claude's settings. The skill runs there too, but only Claude Code supports the agent files, so effort control is Claude Code only.
+Zip the `skills/smart-task-router` folder and upload it in the Skills section of Claude's settings. The skill runs there too, but only Claude Code supports the agent files, so effort control is Claude Code only.
 
 ## Use it
 
